@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>METRO RUSH – Neon Runner</title>
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<button id="snd" class="snd round" title="Sound">🔊</button>
+
+<div id="hud" class="hide">
+  <div class="stat">🏁 <b id="sc">0</b> m</div>
+  <div class="stat">🪙 <b id="co">0</b></div>
+  <div class="stat">🏆 <b id="bs">0</b></div>
+  <div id="pw"></div>
+</div>
+
+<div id="menu" class="screen">
+  <h1>METRO RUSH 🚇</h1>
+  <h2>NEON RUNNER</h2>
+  <p class="best">🏆 Best score: <b id="mbest">0</b></p>
+  <button class="btn" id="play">▶ PLAY GAME</button>
+  <button class="btn alt" id="howb">❓ HOW TO PLAY</button>
+  <button class="btn alt snd">🔊 SOUND ON</button>
+</div>
+
+<div id="how" class="screen hide">
+  <h2>HOW TO PLAY</h2>
+  <div class="panel">
+    <p><b>Desktop:</b> ← → change lane · ↑ / Space jump · ↓ slide</p>
+    <p><b>Mobile:</b> swipe left / right / up / down (tap = jump)</p>
+    <p>🚆 Dodge trains by switching lanes · 🚧 jump low barriers, boxes and cones · 🟣 slide under tunnel gates</p>
+    <p>🧲 Magnet · 🚀 Jetpack · 👟 Super Jump · 🛡️ Shield (saves you once) · ⚡ Speed Boost</p>
+    <p>Collect 🪙 coins. Distance is your score — and the metro keeps getting faster!</p>
+  </div>
+  <button class="btn" id="back">⬅ BACK</button>
+</div>
+
+<div id="over" class="screen hide">
+  <h1>GAME OVER!</h1>
+  <p id="newbest" class="newbest hide">🎉 NEW BEST SCORE!</p>
+  <div class="panel">
+    <p>Final score: <b id="fs">0</b> m</p>
+    <p>Coins collected: <b id="fc">0</b> 🪙</p>
+    <p>Best score: <b id="fb">0</b> m</p>
+  </div>
+  <button class="btn" id="again">↻ PLAY AGAIN</button>
+  <button class="btn alt" id="home">🏠 HOME</button>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
